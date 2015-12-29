@@ -4,4 +4,5 @@ In default configuration in-memory H2 database is used. You can preview tables b
 
 and logging in:
 
+![H2 database logging window](https://github.com/sajmmon/Pilincs/blob/master/docs/h2-console.png)
  
