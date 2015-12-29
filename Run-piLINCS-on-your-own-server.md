@@ -1,7 +1,3 @@
-
-=============
-## Run piLINCS on your server
-
 In order to run your own piLINCS you need to have current Java installed. Gradle and git are used to ease building sources.
 
 ### Download sources
