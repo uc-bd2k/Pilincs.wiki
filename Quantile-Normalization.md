@@ -1,4 +1,4 @@
-`Input matrix is: List{ List{5, null, null, 4}, {4, 1, 4, 2}, {3, 4, 6, 8}}
+<pre>Input matrix is:
 
  A    5    4    3
  B    NA   1    4
@@ -39,4 +39,5 @@ Ranks are:
  A    5.66      4.83    2.66
  B    3.5       2.66    3.5
  C    3.5       4.83    4.83
- D    2.66      3.5     5.66`
+ D    2.66      3.5     5.66
+</pre>
