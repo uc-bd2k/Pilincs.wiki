@@ -1,0 +1,1 @@
+Here I describe how to develop piLINCS with Intellij Idea IDE.
