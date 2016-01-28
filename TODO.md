@@ -1,26 +1,31 @@
-1. Assay name (P100, GCP, L1000 etc.) should be added to quick search;
-2. Full n-tuple description (cell, perturbation, dose, time etc.) for 
+
+* Homepage with clicking piLINCS.
+* String integration
+* Debug quantile normalization
+* Implement and test z-score normalization 
+* **DONE** Assay name (P100, GCP, L1000 etc.) should be added to quick search;
+* Full n-tuple description (cell, perturbation, dose, time etc.) for 
 each profile should be available in 'profile' and 'merged profile' view 
 (how exactly is another matter, we do not want this to be too clunky);
-3. Names of profiles in 'merged profile' view should be links to raw 
+* Names of profiles in 'merged profile' view should be links to raw 
 data with rows corresponding to replicates that were used for 
 aggregation/merging;
-4. One possibility is that we simply cross-link RunID back to raw data;
-5. When exporting JSON file with merged profiles, the exported files 
+* One possibility is that we simply cross-link RunID back to raw data;
+* When exporting JSON file with merged profiles, the exported files 
 should be self-sufficient, i.e., columns/rows (properly added to JSON 
 hierarchical structure) with peptide and experiment (n-tuple) 
 description should be included;
-6. In addition to JSON, a simple csv (or other text format consistent 
+* In addition to JSON, a simple csv (or other text format consistent 
 with Excel) export format needs to be added, containing rows with merged 
 profiles and columns with peptides/probes for P100, GCP and other assays 
 in the future.
-7. In 'merged profile' view individual bars representing peptide 
+* In 'merged profile' view individual bars representing peptide 
 abundance should be labeled (when hovering mouse);
-8. Re-normalized data should be made available in 'profile' and 'merged 
+* Re-normalized data should be made available in 'profile' and 'merged 
 profile' views, just like the original data;
-9. Visualization of P100/GCP data sets provided by Avi's group 
+* Visualization of P100/GCP data sets provided by Avi's group 
 (including their 'clustergrams') should be cross-linked (or perhaps 
 added directly as another tab instead of our previous heatmap tab);
-10. Little bugs: export button in Firefox (and other browser issues), 
+* Little bugs: export button in Firefox (and other browser issues), 
 negative page numbers when displaying less than a few pages of data in 
 merged profiles.
