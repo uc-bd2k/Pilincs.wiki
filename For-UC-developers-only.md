@@ -16,7 +16,7 @@ rm -rf pilincs/
 # Clone recent sources 
 git clone https://github.com/sajmmon/Pilincs.git
 
-# Enter PLN directory
+# Enter piLINCS directory
 cd pilincs/
 
 # Build sources
@@ -25,6 +25,6 @@ gradle clean build
 # Run the application
 java -jar build/libs/*.jar
 
-# Within short while the application should be running and available in:
+# Within a short while the application should be running in:
 http://localhost:8080/pilincs/
 </pre>
