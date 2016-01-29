@@ -1,5 +1,5 @@
 
-* Homepage with clicking piLINCS.
+* Homepage link under piLINCS logo
 * String integration
 * Debug quantile normalization
 * Implement and test z-score normalization 
