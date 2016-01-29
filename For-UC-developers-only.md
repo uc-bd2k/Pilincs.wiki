@@ -7,7 +7,7 @@ cd
 # List all running processes and find PID of piLINCS
 ps -u
 
-# Stop PLN with e.g. 21476 PID
+# Stop piLINCS with e.g. 21476 PID
 kill 21476
 
 # Remove previous sources
