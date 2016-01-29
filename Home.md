@@ -5,6 +5,9 @@ for Developers:
 * [Database structure](https://github.com/sajmmon/Pilincs/wiki/Learn-database-schema)
 * [Development with Intellij Idea](https://github.com/sajmmon/Pilincs/wiki/Setting-up-development-environment)
 
+for Developers in UC only
+* [Restart piLINCS from GitHub](https://github.com/sajmmon/Pilincs/wiki/For-UC-developers-only)
+
 for Data Scientists:
 * [Quantile normalization](https://github.com/sajmmon/Pilincs/wiki/Quantile-Normalization)
 
