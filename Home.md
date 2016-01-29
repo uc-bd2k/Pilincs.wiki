@@ -5,7 +5,7 @@ for Developers:
 * [Database structure](https://github.com/sajmmon/Pilincs/wiki/Learn-database-schema)
 * [Development with Intellij Idea](https://github.com/sajmmon/Pilincs/wiki/Setting-up-development-environment)
 
-for Developers in UC only
+for Developers in University of Cincinnati
 * [Restart piLINCS from GitHub](https://github.com/sajmmon/Pilincs/wiki/For-UC-developers-only)
 
 for Data Scientists:
