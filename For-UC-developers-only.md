@@ -17,7 +17,7 @@ rm -rf pilincs/
 git clone https://github.com/sajmmon/Pilincs.git
 
 # Enter piLINCS directory
-cd pilincs/
+cd Pilincs/
 
 # Build sources
 gradle clean build
