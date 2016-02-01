@@ -29,3 +29,4 @@ added directly as another tab instead of our previous heatmap tab);
 * Little bugs: export button in Firefox (and other browser issues), 
 negative page numbers when displaying less than a few pages of data in 
 merged profiles.
+* Add search terms to URL (analyze in ilincs)
