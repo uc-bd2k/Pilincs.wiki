@@ -26,7 +26,7 @@ profile' views, just like the original data;
 * Visualization of P100/GCP data sets provided by Avi's group 
 (including their 'clustergrams') should be cross-linked (or perhaps 
 added directly as another tab instead of our previous heatmap tab);
-* Little bugs: export button in Firefox (and other browser issues), 
+* <strike>Little bugs: export button in Firefox (and other browser issues), 
 negative page numbers when displaying less than a few pages of data in 
-merged profiles.
-* Add search terms to URL (analyze in ilincs)
+merged profiles.</strike>
+* <strike>Add search terms to URL (analyze in ilincs)</strike>
