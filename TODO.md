@@ -3,7 +3,7 @@
 * <strike>String integration </strike>
 * Debug quantile normalization
 * Implement and test z-score normalization 
-* Assay name (P100, GCP, L1000 etc.) should be added to quick search;
+* <strike>Assay name (P100, GCP, L1000 etc.) should be added to quick search;</strike>
 * Full n-tuple description (cell, perturbation, dose, time etc.) for 
 each profile should be available in 'profile' and 'merged profile' view 
 (how exactly is another matter, we do not want this to be too clunky);
