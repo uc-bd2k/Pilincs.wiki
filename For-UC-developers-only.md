@@ -1,5 +1,5 @@
 <pre># In order to run piLINCS you need to VPN to UC’s network and ssh with:
-ssh szymon@10.165.4.32
+ssh postdoc@10.165.4.32
 
 # Go to user’s directory
 cd
