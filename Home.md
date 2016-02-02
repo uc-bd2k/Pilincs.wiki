@@ -2,7 +2,7 @@ Welcome to the Pilincs wiki!
 
 for Developers:
 * [Run on your server](https://github.com/sajmmon/Pilincs/wiki/Run-piLINCS-on-your-own-server)
-* [Modify configuration](https://github.com/sajmmon/Pilincs/wiki/Configuration-file)
+* [Configuration file](https://github.com/sajmmon/Pilincs/wiki/Configuration-file)
 * [Database structure](https://github.com/sajmmon/Pilincs/wiki/Learn-database-schema)
 * [Development with Intellij Idea](https://github.com/sajmmon/Pilincs/wiki/Setting-up-development-environment)
 
