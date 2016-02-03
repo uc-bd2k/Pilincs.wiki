@@ -5,7 +5,8 @@ In order to run pilincs with MySQL type:
  ```
 This profile requires:
 * MySQL server running 
-* Existence of a database named ``pilincs`` 
+* Existence of a database named ``pilincs`` (the name can be changed in configuration file)
+* Warning! All tables in the database are dropped at startup by Hibernate
 * A user account with credentials as in Yaml 
 
 More detailed instructions:<br/>
