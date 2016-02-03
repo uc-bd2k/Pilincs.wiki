@@ -5,4 +5,4 @@
 * [Development with Intellij Idea](https://github.com/sajmmon/Pilincs/wiki/Setting-up-development-environment)
 * [Restart piLINCS from GitHub](https://github.com/sajmmon/Pilincs/wiki/For-UC-developers-only)
 * [Quantile normalization](https://github.com/sajmmon/Pilincs/wiki/Quantile-Normalization)
-* [TODO](https://github.com/sajmmon/Pilincs/wiki/TODO)
+* [TODO](wiki/TODO)
