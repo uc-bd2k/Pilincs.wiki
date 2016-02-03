@@ -2,6 +2,7 @@
 * [Run on your server](wiki/Run-piLINCS-on-your-own-server)
 * [Modify configuration](wiki/Configuration-file)
 * [H2 in-memory database](wiki/Learn-database-schema)
+* [MySQL database](wiki/MySQL-database)
 * [Development with Intellij Idea](wiki/Setting-up-development-environment)
 * [Restart piLINCS from GitHub](wiki/For-UC-developers-only)
 * [Quantile normalization](wiki/Quantile-Normalization)
