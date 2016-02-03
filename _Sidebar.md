@@ -5,5 +5,6 @@
 * [MySQL database](wiki/MySQL-database)
 * [Development with Intellij Idea](wiki/Setting-up-development-environment)
 * [Restart piLINCS from GitHub](wiki/For-UC-developers-only)
+* [Apache Proxy](wiki/Apache-proxy)
 * [Quantile normalization](wiki/Quantile-Normalization)
 * [TODO](wiki/TODO)
