@@ -1,4 +1,4 @@
-In general MySQL is much slower than H2 in populating table. But it is slightly faster in responding to queries.
+In general MySQL is much slower than H2 in populating tables. But it is slightly faster in responding to queries.
 In order to run pilincs with MySQL type: 
  
  ```
