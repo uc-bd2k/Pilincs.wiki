@@ -1,4 +1,4 @@
-Welcome to the Pilincs wiki!
+Welcome my friend!
 
 for Developers:
 * [Run on your server](wiki/Run-piLINCS-on-your-own-server)
