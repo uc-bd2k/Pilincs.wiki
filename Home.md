@@ -9,6 +9,7 @@ for Developers:
 
 for Developers in University of Cincinnati
 * [Restart piLINCS from GitHub](wiki/For-UC-developers-only)
+* [Apache Proxy](wiki/Apache-proxy)
 
 for Data Scientists:
 * [Quantile normalization](wiki/Quantile-Normalization)
