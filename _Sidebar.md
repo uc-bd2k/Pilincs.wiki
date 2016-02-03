@@ -1,4 +1,4 @@
-[Wiki Home](wiki/)
+[Wiki Home](https://github.com/uc-bd2k/Pilincs/wiki)
 * [Run on your server](wiki/Run-piLINCS-on-your-own-server)
 * [Modify configuration](wiki/Configuration-file)
 * [Database structure](wiki/Learn-database-schema)
