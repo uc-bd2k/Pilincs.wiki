@@ -3,7 +3,7 @@ Welcome to the Pilincs wiki!
 for Developers:
 * [Run on your server](wiki/Run-piLINCS-on-your-own-server)
 * [Configuration file](wiki/Configuration-file)
-* [Database structure](wiki/Learn-database-schema)
+* [H2 in-memory database](wiki/Learn-database-schema)
 * [Development with Intellij Idea](wiki/Setting-up-development-environment)
 
 for Developers in University of Cincinnati
