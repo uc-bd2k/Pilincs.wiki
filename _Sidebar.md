@@ -1,7 +1,7 @@
 [Wiki Home](https://github.com/uc-bd2k/Pilincs/wiki)
 * [Run on your server](wiki/Run-piLINCS-on-your-own-server)
 * [Modify configuration](wiki/Configuration-file)
-* [Database structure](wiki/Learn-database-schema)
+* [H2 in-memory database](wiki/Learn-database-schema)
 * [Development with Intellij Idea](wiki/Setting-up-development-environment)
 * [Restart piLINCS from GitHub](wiki/For-UC-developers-only)
 * [Quantile normalization](wiki/Quantile-Normalization)
