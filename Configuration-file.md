@@ -7,9 +7,14 @@
  After changing properties file you need to build sources again. To run `mysql` profile type: 
  
  ```
- java --spring.profiles.active=mysql -jar build/libs/*.jar
+ java -jar build/libs/*.jar --spring.profiles.active=mysql 
  ```
- Consider changing database engine (a template of MySQL configuration is included). You may also change deployment path (currently set to /pilincs). Or just select Panorama folders that are relevant to your needs.
+In the example above mysql profile is run. It requires:
+* MySQL server running 
+* Existence of a database named pilincs (all tables are being dropped at startup)
+* A user account with credentials as in Yaml file
+
+You may also change e.g. deployment path or port (currently set to /pilincs and 8080). Or just select Panorama folders that are relevant to your needs.
 
 Preview of the configuration file is here:<br/> 
  https://github.com/sajmmon/Pilincs/blob/master/src/main/resources/application.yml
