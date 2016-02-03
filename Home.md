@@ -3,11 +3,11 @@ for Developers:
 * [Run on your server](wiki/Run-piLINCS-on-your-own-server)
 * [Configuration file](wiki/Configuration-file)
 * [H2 in-memory database](wiki/Learn-database-schema)
-* [MySQL database](wiki/MySQL-database)
 * [Development with Intellij Idea](wiki/Setting-up-development-environment)
 
 for Developers in University of Cincinnati
 * [Restart piLINCS from GitHub](wiki/For-UC-developers-only)
+* [MySQL database](wiki/MySQL-database)
 * [Apache Proxy](wiki/Apache-proxy)
 
 for Data Scientists:
