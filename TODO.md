@@ -1,6 +1,6 @@
 
 * Homepage link under piLINCS logo
-* String integration <strong>DONE</strong>
+* String integration <strong>PENDING</strong>
 * Debug quantile normalization
 * Implement and test z-score normalization 
 * Assay name (P100, GCP, L1000 etc.) should be added to quick search; <strong>DONE</strong>
