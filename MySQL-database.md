@@ -1,3 +1,4 @@
+In general MySQL is much slower than H2 in populating table. But it is slightly faster in responding to queries.
 In order to run pilincs with MySQL type: 
  
  ```
@@ -21,5 +22,9 @@ More detailed instructions:<br/>
 Please remember about a space after ':'
 ```
 
-5. Build pilincs with ``gradle clean build``.
+Now build pilincs with ``gradle clean build``.
 
+
+***
+
+If you wish to monitor or preview MySQL server user 'MySQL Workbench' and define connection to '10.165.4.32:3306'.
