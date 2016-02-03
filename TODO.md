@@ -1,9 +1,9 @@
 
 * Homepage link under piLINCS logo
-* <strike>String integration </strike>
+* String integration <strong>DONE</strong>
 * Debug quantile normalization
 * Implement and test z-score normalization 
-* <strike>Assay name (P100, GCP, L1000 etc.) should be added to quick search;</strike>
+* Assay name (P100, GCP, L1000 etc.) should be added to quick search; <strong>DONE</strong>
 * Full n-tuple description (cell, perturbation, dose, time etc.) for 
 each profile should be available in 'profile' and 'merged profile' view 
 (how exactly is another matter, we do not want this to be too clunky);
@@ -23,10 +23,10 @@ in the future.
 abundance should be labeled (when hovering mouse);
 * Re-normalized data should be made available in 'profile' and 'merged 
 profile' views, just like the original data;
-* <strike> Visualization of P100/GCP data sets provided by Avi's group 
+*  Visualization of P100/GCP data sets provided by Avi's group 
 (including their 'clustergrams') should be cross-linked (or perhaps 
-added directly as another tab instead of our previous heatmap tab);</strike>
-* <strike>Little bugs: export button in Firefox (and other browser issues), 
+added directly as another tab instead of our previous heatmap tab); <strong>DONE</strong>
+* Little bugs: export button in Firefox (and other browser issues), 
 negative page numbers when displaying less than a few pages of data in 
-merged profiles.</strike>
-* <strike>Add search terms to URL (analyze in ilincs)</strike>
+merged profiles. <strong>DONE</strong>
+* Add search terms to URL (analyze in ilincs) <strong>DONE</strong>
