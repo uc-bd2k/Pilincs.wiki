@@ -16,7 +16,9 @@ More detailed instructions:<br/>
 ```
     username: your-user
     password: your-password
+
+Please remember about a space after ':'
 ```
-Please remember about a space after ':'.<br/>
+
 5. Build pilincs with ``gradle clean build``.
 
