@@ -5,8 +5,9 @@
 * Implement and test z-score normalization 
 * Assay name (P100, GCP, L1000 etc.) should be added to quick search; <strong>DONE</strong>
 * Full n-tuple description (cell, perturbation, dose, time etc.) for 
-each profile should be available in 'profile' and 'merged profile' view 
-(how exactly is another matter, we do not want this to be too clunky);
+each profile should be available in 'profile' <strong>DONE</strong>
+* Full n-tuple description (cell, perturbation, dose, time etc.) for 
+each profile should be available 'merged profile' view (how exactly is another matter, we do not want this to be too clunky);
 * Names of profiles in 'merged profile' view should be links to raw 
 data with rows corresponding to replicates that were used for 
 aggregation/merging;
