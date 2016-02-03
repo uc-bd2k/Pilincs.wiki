@@ -1,7 +1,8 @@
 <pre># In order to run piLINCS you need to VPN to UC’s network and ssh with:
 ssh postdoc@10.165.4.32
 
-# Warning! Use <strong>screen</strong> tool to maintain your process active after logging our from SSH
+# Warning! Use <strong>screen</strong> to maintain your process active after logging out.
+# You can also log in to the server with NoMachine GUI
 
 # Let's start. Firstly, go to user’s directory
 cd
