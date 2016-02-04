@@ -15,3 +15,6 @@ for Data Scientists:
 
 planned improvements:
 * [TODO](wiki/TODO)
+
+links:
+* [Panorama documentation](https://panoramaweb.org/labkey/project/LINCS-DCIC/Documentation/begin.view?)
