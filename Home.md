@@ -18,3 +18,4 @@ planned improvements:
 
 links:
 * [Panorama documentation](https://panoramaweb.org/labkey/project/LINCS-DCIC/Documentation/begin.view?)
+* [LINCS-DCIC](http://lincs-dcic.org/)
