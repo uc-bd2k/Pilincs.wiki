@@ -1,9 +1,22 @@
 In general MySQL is much slower than H2 in populating tables. But it is slightly faster in responding to queries.
-In order to run pilincs with MySQL type: 
+In order to run pilincs with local and populated MySQL database type: 
  
  ```
  java -jar build/libs/*.jar --spring.profiles.active=mysql 
  ```
+
+If you wish to use remote database, specify its location in config file or in command line e.g.:
+
+```
+--spring.datasource.url=jdbc:mysql://10.165.4.32:3306/pilincs_20160205
+```
+
+If you wish to populate MySQL from scratch add modify `jpa.hibernate.ddl-auto` from default `none` to `create-drop`:
+
+```
+--jpa.hibernate.ddl-auto: create-drop
+```
+
 This profile requires:
 * MySQL server running 
 * Existence of a database named ``pilincs`` (the name can be changed in configuration file)
@@ -28,3 +41,16 @@ Now build pilincs with ``gradle clean build``.
 ***
 
 If you wish to monitor or preview MySQL server user 'MySQL Workbench' and define connection to '10.165.4.32:3306'.
+
+***
+
+In order to create a backup of MySQL database run in shell:
+```
+mysqldump -u myuser -p pilincs > dump.sql
+# You will be asked for a password
+```
+In order to restore a database from a backup run in shell:
+```
+mysql -u myuser -p pilincs < dump.sql
+# You will be asked for a password
+```
