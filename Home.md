@@ -17,5 +17,6 @@ planned improvements:
 * [TODO](wiki/TODO)
 
 links:
-* [Panorama documentation](https://panoramaweb.org/labkey/project/LINCS-DCIC/Documentation/begin.view?)
+* [Description of Panorama datasets](https://panoramaweb.org/labkey/project/LINCS/begin.view?)
+* [Panorama documentation for Developers](https://panoramaweb.org/labkey/project/LINCS-DCIC/Documentation/begin.view?)
 * [LINCS-DCIC](http://lincs-dcic.org/)
