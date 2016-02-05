@@ -6,7 +6,7 @@
  ```
 You may change e.g. logging file name, deployment path or port (currently set to /pilincs and 8080). Or select Panorama folders that are relevant to your needs. After changing properties file you need to build sources again. 
 
-If you wish to overwrite one of the values in the configuration file without recompiling the project you may do when starting piLINCS from command line. For example to change the name of the logging file from `pilincs-logs.txt` to `my-logs.txt` start piLINCS with:
+If you wish to overwrite one of the values in the configuration file without recompiling the project you may do it when starting piLINCS from command line. For example to change the name of the logging file from `pilincs-logs.txt` to `my-logs.txt` start piLINCS with:
 
 ``` 
 java -jar build/libs/*.jar --logging.file=my-logs.txt
