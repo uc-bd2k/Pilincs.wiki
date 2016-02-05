@@ -25,7 +25,7 @@ Application is bundled as a jar file. Run it with java by:
 java -jar build/libs/*.jar --jpa.hibernate.ddl-auto=create-drop
 ```
 
-You specify that you wish to populate a DB from scratch with `jpa.hibernate.ddl-auto` set to `create-drop`.
+You specify that you wish to populate a DB from scratch with `jpa.hibernate.ddl-auto` set to `create-drop`. You need to specify this option to run piLINCS with default H2 in-memory database.
 
 In the background Tomcat is started as well as H2 database. Your application is available in:
 [localhost:8080/pilincs](http://www.localhost:8080/pilincs)
