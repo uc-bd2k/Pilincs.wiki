@@ -23,7 +23,7 @@ java -jar build/libs/*.jar
 --spring.datasource.password=MYPASSWORD
 --spring.hibernate.ddl-auto=create-drop 
 ```
-By default it is set in the [configuration file](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/resources/application.yml) to **none**.
+By default ``hibernate.ddl-auto`` is set in the [configuration file](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/resources/application.yml) to **none**. Which means that we wish to use an existing database.
 
 ***
 
