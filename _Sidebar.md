@@ -3,7 +3,7 @@
 * [Modify configuration](Configuration-file)
 * [H2 in-memory database](Learn-database-schema)
 * [MySQL database](MySQL-database)
-* [Development with Intellij Idea](Setting-up-development-environment)
+* [Development with IntelliJ Idea](Setting-up-development-environment)
 * [Restart piLINCS from GitHub](For-UC-developers-only)
 * [Apache Proxy](Apache-proxy)
 * [Quantile normalization](Quantile-Normalization)
