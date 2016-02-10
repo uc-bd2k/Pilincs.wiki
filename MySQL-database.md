@@ -11,10 +11,10 @@ If you wish to use remote database, specify its location in config file or in co
 --spring.datasource.url=jdbc:mysql://10.165.4.32:3306/pilincs_20160205
 ```
 
-If you wish to populate MySQL from scratch add modify `jpa.hibernate.ddl-auto` from default `none` to `create-drop`:
+If you wish to populate MySQL from scratch add modify `spring.jpa.hibernate.ddl-auto` from default `none` to `create-drop`:
 
 ```
---jpa.hibernate.ddl-auto: create-drop
+--spring.jpa.hibernate.ddl-auto: create-drop
 ```
 
 This profile requires:
