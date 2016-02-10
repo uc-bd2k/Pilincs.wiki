@@ -46,16 +46,16 @@ Now build pilincs with ``gradle clean build``.
 
 ***
 
-If you wish to monitor or preview MySQL server user 'MySQL Workbench' and define connection to '10.165.4.32:3306'.
+If you wish to monitor or preview MySQL server use 'MySQL Workbench'.
 
 ***
 
-In order to create a backup of MySQL database run in shell:
+In order to create a backup of MySQL database run following in a shell:
 ```
 mysqldump -u myuser -p pilincs > dump.sql
 # You will be asked for a password
 ```
-In order to restore a database from a backup run in shell:
+In order to restore a database from a backup run in a shell:
 ```
 mysql -u myuser -p pilincs < dump.sql
 # You will be asked for a password
