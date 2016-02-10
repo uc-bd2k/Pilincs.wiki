@@ -26,6 +26,7 @@ cd Pilincs; gradle idea;
 1. Install Intellij IDEA Ultimate Edition
 
 2. Start IDEA and select to import project by pointing at its build.gradle file
+![](https://github.com/uc-bd2k/Pilincs/blob/master/docs/3-import-gradle.png)
 
 3. Update Project Settings should pop-up. Here you may update the path to gradle/bin or decide to use auto-import
 
