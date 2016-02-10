@@ -17,6 +17,10 @@ java -jar build/libs/*.jar
 In order run piLINCS with a database that needs to be populated I also specify how Hibernate should handle data initialization, so I overwrite default behavior with:
 
 ```
+java -jar build/libs/*.jar 
+--spring.profiles.active=mysql 
+--spring.datasource.url=jdbc:mysql://110.165.104.119:3306/pilincs 
+--spring.datasource.password=MYPASSWORD
 --spring.hibernate.ddl-auto=create-drop 
 ```
 By default it is set in the [configuration file](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/resources/application.yml) to **none**.
