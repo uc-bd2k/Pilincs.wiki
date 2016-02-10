@@ -14,7 +14,7 @@ java -jar build/libs/*.jar
 --spring.datasource.password=MYPASSWORD
 ```
 
-In order run piLINCS with a database that needs to be populated I also specify how Hibernate should handle data initialization, so I overwrite default behavior with:
+In order to run piLINCS with a database that needs to be populated I also specify how Hibernate should handle data initialization, so I overwrite default behavior with:
 
 ```
 java -jar build/libs/*.jar 
