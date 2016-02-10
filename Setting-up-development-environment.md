@@ -26,16 +26,24 @@ cd Pilincs; gradle idea;
 1. Install Intellij IDEA Ultimate Edition
 
 2. Start IDEA and select to import project by pointing at its build.gradle file
+
 ![](https://github.com/uc-bd2k/Pilincs/blob/master/docs/3-import-gradle.png)
 
 3. Update Project Settings should pop-up. Here you may update the path to gradle/bin or decide to use auto-import
 
+![](https://github.com/uc-bd2k/Pilincs/blob/master/docs/4-import-project-settings.png)
+
 4. If project SDK is not defined click on "Setup SDK". Please point to your location of Java and select language level 8.
+
+![](https://github.com/uc-bd2k/Pilincs/blob/master/docs/6-sdk-configuration.png)
 
 5. Go to "Run" in top menu and add new configuration as Spring Boot, with main class and program arguments as below.
 
+![](https://github.com/uc-bd2k/Pilincs/blob/master/docs/7-run_debug_configuration.png)
+
 6. Run the application. It took for me 400+ seconds to populate H2 and start Tomcat. Now the application is available in localhost:8080/pilincs.
 
+![](https://github.com/uc-bd2k/Pilincs/blob/master/docs/8-application_is_running.png)
 
 ***
 Let's hot swap one of HTML files, they are kept in src/main/resources/static. You can modify any file and use my favorite key combination: CTRL+SHIFT+F9. Now you should be able to see your modification after refreshing your browser.
