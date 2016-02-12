@@ -1,6 +1,6 @@
 
-* Homepage link under piLINCS logo
-* Debug quantile normalization
+* Homepage link under piLINCS logo <strong>DONE</strong>
+* Debug quantile normalization <strong>DONE</strong>
 * Implement and test z-score normalization 
 * Assay name (P100, GCP, L1000 etc.) should be added to quick search; <strong>DONE</strong>
 * Full n-tuple description (cell, perturbation, dose, time etc.) for 
