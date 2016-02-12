@@ -1,5 +1,5 @@
 
-for Developers:
+for Developers
 * [Run on your server](wiki/Run-piLINCS-on-your-own-server)
 * [Configuration file](wiki/Configuration-file)
 * [H2 in-memory database](wiki/Learn-database-schema)
@@ -10,13 +10,13 @@ for Developers in University of Cincinnati
 * [MySQL database](wiki/MySQL-database)
 * [Apache Proxy](wiki/Apache-proxy)
 
-for Data Scientists:
+for Data Scientists
 * [Quantile normalization](wiki/Quantile-Normalization)
 
-planned improvements:
+planned improvements
 * [TODO](wiki/TODO)
 
-links:
+links
 * [Description of Panorama datasets](https://panoramaweb.org/labkey/project/LINCS/begin.view?)
-* [Panorama documentation for Developers](https://panoramaweb.org/labkey/project/LINCS-DCIC/Documentation/begin.view?)
+* [Panorama technical documentation](https://panoramaweb.org/labkey/project/LINCS-DCIC/Documentation/begin.view?)
 * [LINCS-DCIC](http://lincs-dcic.org/)
