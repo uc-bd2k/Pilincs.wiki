@@ -41,3 +41,4 @@ Ranks are:
  C    3.5       4.83    4.83
  D    2.66      3.5     5.66
 </pre>
+In the normalized matrix we should have similar moments for each column.
