@@ -6,7 +6,7 @@
  D    4    2    8
 
 
- After NA replacement:
+ After NA replacement with column average:
 
  A    5    4    3
  B    4.5  1    4
