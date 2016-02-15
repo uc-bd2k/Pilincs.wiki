@@ -10,7 +10,7 @@ In order to run piLINCS with a database that is already populated on Wen's serve
 ```
 java -jar build/libs/*.jar 
 --spring.profiles.active=mysql 
---spring.datasource.url=jdbc:mysql://110.165.104.119:3306/pilincs 
+--spring.datasource.url=jdbc:mysql://db5.ketl.uc.edu:3306/pilincs 
 --spring.datasource.password=MYPASSWORD
 ```
 
