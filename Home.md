@@ -1,4 +1,4 @@
-[ETL Workflow](Workflow-of-transformations)
+Please visit [workflow](Workflow-of-transformations) to see how piLINCS transforms and loads data step by step.
 
 for Developers
 * [Run on your server](wiki/Run-piLINCS-on-your-own-server)
