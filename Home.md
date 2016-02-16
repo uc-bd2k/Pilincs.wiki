@@ -1,6 +1,9 @@
+ETL workflow
+* [Load peptide annotations](wiki/Load-peptide-annotations)
+* [Load sample annotations](wiki/Load-sample-annotations)
+* [Load data points]()
 
 for Developers
-* [Workflow of transformations](Workflow-of-transformations)
 * [Run on your server](wiki/Run-piLINCS-on-your-own-server)
 * [Configuration file](wiki/Configuration-file)
 * [H2 in-memory database](wiki/Learn-database-schema)
