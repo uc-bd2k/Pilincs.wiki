@@ -9,8 +9,9 @@ We try to get from Panorama all *Peptide Annotations* for each assay
 1.1 Assays are specified in [AssayType.java](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/java/edu/uc/eh/datatypes/AssayType.java).
 
 1.2 To get a JSON we use Panorama's API with following endpoints:
-<small>https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation</small>
-https://panoramaweb.org/labkey/query/LINCS/GCP/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation
+
+<sub>https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation
+https://panoramaweb.org/labkey/query/LINCS/GCP/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation</sub>
 
 The URL template of the endpoint is set in config file as *panorama.peptideAnnotationsUrl* program argument
 
@@ -63,9 +64,10 @@ Name: "pr_id"
 We connect to Panorama to get all *Replicate Annotations*
 
 2.1 To get a JSON we use Panorama's API with following endpoints:
+<sub>
 https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=replicateannotation
 https://panoramaweb.org/labkey/query/LINCS/GCP/selectRows.api?schemaName=targetedms&query.queryName=replicateannotation
-
+</sub>
 The URL template of the endpoint is set in config file as *panorama.replicateAnnotationsUrl* 
 
 2.2 Parse JSON to get one 3-tuple with (ReplicateId, Name, Value) for each ReplicateId. For example only one tuple is created from two JavaScript objects below:
