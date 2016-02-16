@@ -1,7 +1,7 @@
 ETL workflow
 * [Load peptide annotations](wiki/Load-peptide-annotations)
-* [Load sample annotations](wiki/Load-sample-annotations)
-* [Load data points]()
+* [Load replicate annotations](wiki/Load-sample-annotations)
+* [Load data points (peak areas)](wiki/Load-data-points)
 
 for Developers
 * [Run on your server](wiki/Run-piLINCS-on-your-own-server)
