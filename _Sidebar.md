@@ -6,5 +6,6 @@
 * [Development with IntelliJ Idea](Setting-up-development-environment)
 * [Restart piLINCS from GitHub](For-UC-developers-only)
 * [Apache Proxy](Apache-proxy)
+* [Processing workflow](Workflow-of-transformations)
 * [Quantile normalization](Quantile-Normalization)
 * [TODO](TODO)
