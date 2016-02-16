@@ -1,7 +1,9 @@
 This site describes data transformations workflow in piLINCS. This workflow is executed if  *spring.jpa.hibernate.ddl-auto=create-drop*.
 
 
-**Firstly**, we try to get from Panorama all *Peptide Annotations* for each assay
+**Firstly** 
+
+We try to get from Panorama all *Peptide Annotations* for each assay
 
 1.1 Assays are specified in [AssayType.java](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/java/edu/uc/eh/datatypes/AssayType.java).
 
@@ -55,7 +57,9 @@ Name: "pr_id"
 
 1.6 Peptide annotations are grouped by PeptideId and save to a DB table: 
 
-**Secondly**, we connect to Panorama to get all *Replicate Annotations*
+**Secondly**
+
+We connect to Panorama to get all *Replicate Annotations*
 
 2.1 To get a JSON we use Panorama's API with following endpoints:
 https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=replicateannotation
@@ -100,4 +104,6 @@ Name: "id"
 
 2.5 Replicates/Samples are grouped by ReplicateId and save to a DB table: 
 
-**Thirdly**, we connect to Panorama to get data points.
+**Thirdly**
+
+We connect to Panorama to get data points.
