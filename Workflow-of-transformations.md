@@ -15,7 +15,7 @@ We try to get from Panorama all *Peptide Annotations* for each assay
 <sub>
 https://panoramaweb.org/labkey/query/LINCS/GCP/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation</sub>
 
-The URL template of the endpoint is set in config file as *panorama.peptideAnnotationsUrl* program argument
+The URL template of the endpoint is set in config file as *panorama.peptideAnnotationsUrl*.
 
 1.3 Parse JSON to get one 3-tuple with (PeptideId, Name, Value) for each PeptideId. For example only one tuple is created from two JavaScript objects below:
 
