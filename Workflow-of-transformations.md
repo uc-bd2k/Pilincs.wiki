@@ -1,7 +1,7 @@
 This site describes data transformations workflow in piLINCS. This workflow is executed if  *spring.jpa.hibernate.ddl-auto=create-drop*.
 
 
-**Firstly** 
+**Step 1** 
 --
 
 We try to get from Panorama all *Peptide Annotations* for each assay
@@ -58,7 +58,7 @@ Name: "pr_id"
 
 1.6 Peptide annotations are grouped by PeptideId and save to a DB table: 
 
-**Secondly**
+**Step 2**
 --
 We connect to Panorama to get all *Replicate Annotations*
 
@@ -105,6 +105,6 @@ Name: "id"
 
 2.5 Replicates/Samples are grouped by ReplicateId and save to a DB table: 
 
-**Thirdly**
+**Step 3**
 --
 We connect to Panorama to get data points.
