@@ -1,16 +1,15 @@
-This site describes processing workflow in piLINCS. This workflow is followed if  **spring.jpa.hibernate.ddl-auto** program argument is set to **create-drop**, which means that a database is populated from scratch.
+This site describes data transformations workflow in piLINCS. This workflow is executed if  *spring.jpa.hibernate.ddl-auto=create-drop*.
 
-**Connect to Panorama**
 
 **Firstly**, we try to get from Panorama all *Peptide Annotations* for each assay
 
 1.1 Assays are specified in [AssayType.java](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/java/edu/uc/eh/datatypes/AssayType.java).
 
 1.2 To get a JSON we use Panorama's API with following endpoints:
-https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation
+<small>https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation</small>
 https://panoramaweb.org/labkey/query/LINCS/GCP/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation
 
-The URL template of the endpoint is set in config file as **panorama.peptideAnnotationsUrl** program argument
+The URL template of the endpoint is set in config file as *panorama.peptideAnnotationsUrl* program argument
 
 1.3 Parse JSON to get one 3-tuple with (PeptideId, Name, Value) for each PeptideId. For example only one tuple is created from two JavaScript objects below:
 
@@ -62,7 +61,7 @@ Name: "pr_id"
 https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=replicateannotation
 https://panoramaweb.org/labkey/query/LINCS/GCP/selectRows.api?schemaName=targetedms&query.queryName=replicateannotation
 
-The URL template of the endpoint is set in config file as **panorama.replicateAnnotationsUrl** 
+The URL template of the endpoint is set in config file as *panorama.replicateAnnotationsUrl* 
 
 2.2 Parse JSON to get one 3-tuple with (ReplicateId, Name, Value) for each ReplicateId. For example only one tuple is created from two JavaScript objects below:
 
