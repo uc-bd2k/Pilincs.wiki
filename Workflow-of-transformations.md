@@ -2,6 +2,7 @@ This site describes data transformations workflow in piLINCS. This workflow is e
 
 
 **Firstly** 
+--
 
 We try to get from Panorama all *Peptide Annotations* for each assay
 
@@ -58,7 +59,7 @@ Name: "pr_id"
 1.6 Peptide annotations are grouped by PeptideId and save to a DB table: 
 
 **Secondly**
-
+--
 We connect to Panorama to get all *Replicate Annotations*
 
 2.1 To get a JSON we use Panorama's API with following endpoints:
@@ -105,5 +106,5 @@ Name: "id"
 2.5 Replicates/Samples are grouped by ReplicateId and save to a DB table: 
 
 **Thirdly**
-
+--
 We connect to Panorama to get data points.
