@@ -1,4 +1,7 @@
-
+* Workflow description
+* User's tutorial <strong>DONE</strong>
+* Developers' tutorial <strong>DONE</strong>
+* Start from existing MySQL database <strong>DONE</strong>
 * Homepage link under piLINCS logo <strong>DONE</strong>
 * Debug quantile normalization <strong>DONE</strong>
 * Implement and test z-score normalization 
