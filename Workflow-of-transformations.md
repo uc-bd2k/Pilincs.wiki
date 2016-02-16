@@ -11,6 +11,7 @@ We try to get from Panorama all *Peptide Annotations* for each assay
 1.2 To get a JSON we use Panorama's API with following endpoints:
 
 <sub>https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation</sub>
+
 <sub>
 https://panoramaweb.org/labkey/query/LINCS/GCP/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation</sub>
 
