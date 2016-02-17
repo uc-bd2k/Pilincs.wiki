@@ -35,7 +35,15 @@ Name: "id"
 "pert_batch_internal_replicate"
 "provenance_code"
 "pert_desc"
-</pre><br/><br/>4. Unexpected situations are written to logs. For example:<br/><br/>5. Replicates/Samples are grouped by ReplicateId and save to a DB table *replicate_annotation*. The fields of the table are defined in [ReplicateAnnotation.java](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/java/edu/uc/eh/domain/ReplicateAnnotation.java).
+</pre><br/><br/>4. Unexpected situations are written to logs. For example:
+<pre>
+2016-02-17 00:04:30.533  WARN 27488 --- [ost-startStop-1] edu.uc.eh.service.ReplicateService       : +++ Two replicates with same key (db, new)
+2016-02-17 00:04:32.497  WARN 27488 --- [ost-startStop-1] edu.uc.eh.service.ReplicateService       : Triple from JSON: IdNameValue{id='99685', name='id', value='PA5-EC63-005A05'}
+2016-02-17 00:04:33.184  WARN 27488 --- [ost-startStop-1] edu.uc.eh.service.ReplicateService       : JSON url: https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=replicateannotation
+2016-02-17 00:04:34.203  WARN 27488 --- [ost-startStop-1] edu.uc.eh.service.ReplicateService       : ReplicateAnnotation{pubchemCid='68210102', pertVehicle='DMSO', pertType='trt_cp', pertTime='3', pertiname='Gsk126', pertId='BRD-A14634327', pertDose='1', detWell='A4', detPlate='P-0017', cellId='A375', replicateId='PA5-EC63-004A04', lsmId='LSM-36365', id=195}
+2016-02-17 00:04:35.277  WARN 27488 --- [ost-startStop-1] edu.uc.eh.service.ReplicateService       : ReplicateAnnotation{pubchemCid='5538', pertVehicle='DMSO', pertType='trt_cp', pertTime='3', pertiname='Tretinoin', pertId='BRD-K64634304', pertDose='3', detWell='A4', detPlate='P-0022', cellId='A375', replicateId='PA5-EC63-004A04', lsmId='LSM-2135', id=null}
+</pre>
+<br/><br/>5. Replicates/Samples are grouped by ReplicateId and save to a DB table *replicate_annotation*. The fields of the table are defined in [ReplicateAnnotation.java](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/java/edu/uc/eh/domain/ReplicateAnnotation.java).
 
 A preview of the table:
 ![](https://github.com/uc-bd2k/Pilincs/blob/master/docs/replicate_ann.png)
