@@ -1,4 +1,4 @@
-Goal: Connect to Panorama to get all *Replicate Annotations*<br/><br/>1. To get a JSON we use Panorama's API with following endpoints:
+**Goal**: Connect to Panorama to get all *Replicate Annotations*<br/><br/>1. To get a JSON we use Panorama's API with following endpoints:
 
 <sub>
 https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=replicateannotation
