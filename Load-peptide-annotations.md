@@ -42,5 +42,7 @@ Name: "pr_id"
 <pre>
 "pr_p100_modified_peptide_code"
 "pr_gcp_modified_peptide_code"
-</pre><br/><br/>6. Peptide annotations are grouped by PeptideId and save to a DB table *peptide_annotation*, the fields of the table are defined in . A preview of the table:
+</pre><br/><br/>6. Peptide annotations are grouped by PeptideId and save to a DB table *peptide_annotation*, the fields of the table are defined in [PeptideAnnotation.java](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/java/edu/uc/eh/domain/PeptideAnnotation.java). 
+
+A preview of the table:
 ![](https://github.com/uc-bd2k/Pilincs/blob/master/docs/peptide_annotation.png)
