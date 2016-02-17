@@ -1,6 +1,7 @@
 **Goal**: Get from Panorama *Peptide Annotations* and save to DB<br/><br/>1. Assays are specified in [AssayType.java](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/java/edu/uc/eh/datatypes/AssayType.java).<br/><br/>2. To get a JSON we use Panorama's API with following endpoints:
 
 <sub>https://panoramaweb.org/labkey/query/LINCS/P100/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation</sub>
+
 <sub>
 https://panoramaweb.org/labkey/query/LINCS/GCP/selectRows.api?schemaName=targetedms&query.queryName=peptideannotation</sub>
 
