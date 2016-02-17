@@ -38,4 +38,4 @@ Name: "id"
 </pre><br/><br/>4. Unexpected situations are written to logs. For example:<br/><br/>5. Replicates/Samples are grouped by ReplicateId and save to a DB table *replicate_annotation*. The fields of the table are defined in [ReplicateAnnotation.java](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/java/edu/uc/eh/domain/ReplicateAnnotation.java).
 
 A preview of the table:
-![](https://github.com/uc-bd2k/Pilincs/blob/master/docs/replicate_annotation.png)
+![](https://github.com/uc-bd2k/Pilincs/blob/master/docs/replicate_ann.png)
