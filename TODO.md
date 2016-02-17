@@ -1,3 +1,5 @@
+* setup gimm14
+* logo at landing page
 * renormalized data part of export
 * Workflow description
 * User's tutorial <strong>DONE</strong>
