@@ -1,5 +1,5 @@
 * JSON format description
-* Modify normalization from None to Broad DSGC
+* Modify normalization from None to Broad DSGC **DONE**
 * include whole datasets export URLs in Export tab **DONE**
 * setup gimm14 **DONE**
 * logo at landing page <strong>DONE</strong>
