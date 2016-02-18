@@ -1,5 +1,8 @@
+* Modify normalization from None to Broad DSGC
+* include whole datasets export URLs in Export tab
 * setup gimm14
-* logo at landing page
+* modify export page with links to whole datasets
+* logo at landing page <strong>DONE</strong>
 * renormalized data part of export
 * Workflow description
 * User's tutorial <strong>DONE</strong>
