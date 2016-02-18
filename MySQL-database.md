@@ -14,6 +14,11 @@ java -jar build/libs/*.jar
 --spring.datasource.password=MYPASSWORD
 ```
 
+The same in one line:
+```
+java -jar build/libs/*.jar --spring.profiles.active=mysql --spring.datasource.url=jdbc:mysql://db5.ketl.uc.edu:3306/pilincs --spring.datasource.password=MYPASSWORD
+```
+
 In order to run piLINCS with a database that needs to be populated I also specify how Hibernate should handle data initialization, so I overwrite default behavior with:
 
 ```
