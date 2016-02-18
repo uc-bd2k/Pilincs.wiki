@@ -47,11 +47,17 @@ In the normalized matrix we should have similar moments for each column.
 Alternative approach to consider:
 
 <pre>
-As an alternative to the above (currently implemented) approach, for missing data points one could/should consider the average rank across the row (peptide/probe/analyte). Thus, if a given peptide 
-is on average low rank (low abundance) across all 
+As an alternative to the above (currently implemented) approach, for missing data points 
+one could/should consider the average rank across the row (peptide/probe/analyte). 
+Thus, if a given peptide is on average low rank (low abundance) across all 
 samples for which it is measured, it should not be imputed as mid-rank 
-within a column, as implied by current approach. Rather, it should be imputed as having a low rank/value that follows its average behavior across samples. We can not impute an 
-average value before re-normalizing since columns/samples could have significant batch effects for example (although in practice we have not observed this for P100 and GCP so far - kudos to Broad!).
+within a column, as implied by current approach. 
+
+Rather, it should be imputed as having a low rank/value that follows its average behavior 
+across samples. We can not impute an average value before re-normalizing since columns/samples 
+could have significant batch effects for instance (although in practice we have not observed 
+this for P100 and GCP so far - kudos to Broad!).
+
 However, we can impute the average rank and then subsequently the corresponding average value for that rank. 
 In other words, once we have the expected rank, we assign for the missing point the value for that 
 rank in the column of interest (if this rank is present), or the average 
@@ -107,5 +113,13 @@ So, in the end, we are imputing mean value for that row (over
 values that are not missing), as desired. This is unlikely to make a 
 significant overall difference in our case,  
 given how well data seem to be normalized already. However, such 
-average (per row) imputed values would be more realistic. It should be also noted that none of the two variants gives perfect solution, and they both break down as the number of missing values becomes large. In the case of the second (alternative) approach with mean per row discussed here, ranks for non-missing data points get inflated as the fraction of missing data points increases, which could lead to systematic bias (probably not so bad, though, given that points that are missing are largely expected to correspond to low abundance (low rank) peptides). Needs testing!
+average (per row) imputed values would be more realistic. 
+
+It should be also noted that none of the two variants gives perfect solution, 
+and they both break down as the number of missing values becomes large. 
+In the case of the second (alternative) approach with mean per row discussed here, 
+ranks for non-missing data points get inflated as the fraction of missing data 
+points increases, which could lead to systematic bias (probably not so bad, 
+though, given that points that are missing are largely expected to correspond 
+to low abundance (low rank) peptides). Needs testing!
 </pre>
