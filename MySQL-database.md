@@ -26,7 +26,7 @@ java -jar build/libs/*.jar
 --spring.profiles.active=mysql 
 --spring.datasource.url=jdbc:mysql://db5.ketl.uc.edu:3306/pilincs 
 --spring.datasource.password=MYPASSWORD
---spring.hibernate.ddl-auto=create-drop 
+--spring.jpa.hibernate.ddl-auto=create-drop 
 ```
 By default ``hibernate.ddl-auto`` is set in the [configuration file](https://github.com/uc-bd2k/Pilincs/blob/master/src/main/resources/application.yml) to **none**. Which means that already existing database is used.
 
