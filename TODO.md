@@ -1,3 +1,4 @@
+* JSON format description
 * Modify normalization from None to Broad DSGC
 * include whole datasets export URLs in Export tab
 * setup gimm14
