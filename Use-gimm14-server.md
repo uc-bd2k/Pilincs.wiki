@@ -1,4 +1,4 @@
-I had to install Java8 and Gradle in Gimm14. They are in:
+We need to install Java8 and Gradle in Gimm14. They are in:
 ```
 /usr/local/java
 /usr/local/gradle
