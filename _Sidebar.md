@@ -5,6 +5,7 @@
 * [MySQL database](MySQL-database)
 * [Development with IntelliJ Idea](Setting-up-development-environment)
 * [Restart piLINCS from GitHub](For-UC-developers-only)
+* [Use GIMM14](wiki/Use-gimm14-server)
 * [Apache Proxy](Apache-proxy)
 * [Processing workflow](Workflow-of-transformations)
 * [Quantile normalization](Quantile-Normalization)
