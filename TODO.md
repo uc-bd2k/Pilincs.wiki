@@ -1,10 +1,8 @@
 * JSON format description
 * Modify normalization from None to Broad DSGC
-* include whole datasets export URLs in Export tab
-* setup gimm14
-* modify export page with links to whole datasets
+* include whole datasets export URLs in Export tab **DONE**
+* setup gimm14 **DONE**
 * logo at landing page <strong>DONE</strong>
-* renormalized data part of export
 * Workflow description
 * User's tutorial <strong>DONE</strong>
 * Developers' tutorial <strong>DONE</strong>
