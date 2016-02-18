@@ -11,6 +11,7 @@ for Developers
 
 for Developers in University of Cincinnati
 * [Restart piLINCS from GitHub](wiki/For-UC-developers-only)
+* [Use GIMM14](wiki/Use-gimm14-server)
 * [MySQL database](wiki/MySQL-database)
 * [Apache Proxy](wiki/Apache-proxy)
 
