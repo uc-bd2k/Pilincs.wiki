@@ -47,24 +47,28 @@ In the normalized matrix we should have similar moments for each column.
 Alternative approach to consider:
 
 <pre>
-As an alternative to the above (currently implemented) approach, for missing data points 
-one could/should consider the average rank across the row (peptide/probe/analyte). 
+As an alternative to the above (currently implemented) approach, 
+for missing data points one could/should consider the average rank 
+across the row (peptide/probe/analyte). 
+
 Thus, if a given peptide is on average low rank (low abundance) across all 
 samples for which it is measured, it should not be imputed as mid-rank 
 within a column, as implied by current approach. 
 
-Rather, it should be imputed as having a low rank/value that follows its average behavior 
-across samples. We can not impute an average value before re-normalizing since columns/samples 
-could have significant batch effects for instance (although in practice we have not observed 
-this for P100 and GCP so far - kudos to Broad!).
+Rather, it should be imputed as having a low rank/value that follows its 
+average behavior across samples. We can not impute an average value before 
+re-normalizing since columns/samples could have significant batch effects, 
+for instance (although in practice we have not observed this for P100 or GCP
+so far - kudos to Broad!).
 
-However, we can impute the average rank and then subsequently the corresponding average value for that rank. 
-In other words, once we have the expected rank, we assign for the missing point the value for that 
-rank in the column of interest (if this rank is present), or the average 
-value of closest ranks (if the average rank falls between), or the value 
-for the lowest (or highest) rank if the average rank falls below the lowest (above the highest) rank. 
-Thus, for the example used above, this 
-would look as follows:
+However, we can impute the average rank and then subsequently the corresponding 
+average value for that rank. In other words, once we have the expected rank, 
+we assign for the missing point the value for that rank in the column of interest 
+(if this rank is present), or the average value of closest ranks (if the average 
+rank falls between), or the value for the lowest (or highest) rank if the average 
+rank falls below the lowest (above the highest) rank. 
+
+Thus, for the example used above, this would look as follows:
 
 Input matrix is:
 
