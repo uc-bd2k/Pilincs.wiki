@@ -17,7 +17,7 @@ kill 21476
 rm -rf pilincs/ 
 
 # Clone recent sources 
-git clone https://github.com/sajmmon/Pilincs.git
+git clone https://github.com/uc-bd2k/Pilincs.git
 
 # Enter piLINCS directory
 cd Pilincs/
