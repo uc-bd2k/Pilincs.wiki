@@ -26,7 +26,7 @@ cd Pilincs/
 gradle clean build
 
 # Run the application
-java -jar build/libs/*.jar --jpa.hibernate.ddl-auto=create-drop
+java -jar build/libs/*.jar --spring.jpa.hibernate.ddl-auto=create-drop
 
 # Within a short while the application should be running in:
 http://localhost:8080/pilincs/
