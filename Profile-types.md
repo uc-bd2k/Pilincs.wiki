@@ -8,7 +8,9 @@ At present, the types of profiles that accessed and exported through piLINCS are
 * Profiles: data reorganized as actual profiles with individual replicates
 * Merged profiles: data reorganized as merged/collapsed profiles with replicates collapsed into averaged profiles
 
-In order to explore these different option, please use the 'Export' tab, or browse profiles interactively using 'Raw data', 'Profiles', and 'Merged profiles' tabs.
+In order to explore these different option, please use the 'Export' tab, or browse profiles interactively using [Raw data](http://eh3.uc.edu/pilincs/#/raw-data), [Profiles](http://eh3.uc.edu/pilincs/#/technical-profiles), and [Merged profiles](http://eh3.uc.edu/pilincs/#/merged-profiles) tabs.
+
+Note that 'Merged profiles' with both P100 and GCP profiles require that both are available for any given tuple. If data is available for only one of those profile, only the existing part of the merged profile will be shown.
 
 Note that merged profiles can be also used to display P100+GCP merged profiles that effectively provide a more global view of proteomic responses to perturabations.
 
