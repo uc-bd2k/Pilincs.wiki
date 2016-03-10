@@ -13,7 +13,13 @@ The three basic 'views' listed above enable access to three types/levels of prof
 * Profiles: data reorganized as actual profiles with individual replicates
 * Merged profiles: data reorganized as merged/collapsed profiles with replicates collapsed into averaged profiles
 
-The first view uses a tabular format to display individual data points (peaks corresponding to a specific analyte/peptide). The second view uses a bar chart to represent the entire (P100 or GCP) profile for each technical replicate. The third view uses the same visualization method to display concatenated P100 (blue) and GCP (red) profiles, as long as data is available for a given (cell type, perturbation, dose, time) tuple.
+The following visualization methods are used for these different views:
+
+* Raw data: this tab uses a tabular format to display individual data points (peaks corresponding to a specific analyte/peptide), with links to Panorama
+* Profiles: this view uses a bar chart to represent the entire (P100 or GCP) profile for each technical replicate 
+* Merged profiles: this view uses a bar chart to display concatenated P100 (blue) and GCP (red) profiles, as long as data is available for a given (cell type, perturbation, dose, time) tuple
+
+For illustration of these different view, see a [poster](https://drive.google.com/file/d/0BzIHjdy8rboLN1lQNVNXTXlhMU0/view) poster with examples and screen shots.
 
 
 These three different levels/types of profiles are also used to export data under the [Export tab](http://eh3.uc.edu/pilincs/#/export/0).
