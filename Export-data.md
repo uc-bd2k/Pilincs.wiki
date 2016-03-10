@@ -11,6 +11,6 @@ For STEP 3, just start typing the name of your favorite cell type (e.g., M to se
 
 * STEP 5: use the Export button or use the corresponding API link included below, with "Specified export is also available with API call" prompt.
 
-Note that the data exported in STEP4 will be a subset constructed in conjunction with tuple filters defined in STEP 3. For example, for (P100+GCP,MCF7,Resveratrol) tuple the following API call (and the corresponding data set) will be constracted.
+Note that the data exported in STEP4 will be a subset constructed in conjunction with tuple filters defined in STEP 3. For example, for (P100+GCP,MCF7,Resveratrol) tuple the following API call (and the corresponding data set) will be constructed: http://www.eh3.uc.edu/pilincs/api-assays-paged/?order=asc&limit=100000&offset=0&tags=[{%22name%22:%22MCF7%22,%22flag%22:%22Cell%22,%22annotation%22:%22CellId%22},{%22name%22:%22Resveratrol%22,%22flag%22:%22Perturbation%22,%22annotation%22:%22Pertiname%22},{%22p100%22:true},{%22gcp%22:true}] where %22 corresponds to ".
 
 Note also, that the format used to export data through this mechanism is JSON, with a structure that reflects the type of profile (raw vs. profile vs. merged profile) and should be easy to decipher (search for entries within JSON nested lists delineated by {}).
