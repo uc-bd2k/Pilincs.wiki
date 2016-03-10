@@ -1,4 +1,4 @@
-This Wiki page is part of piLINCS quick help. This page deals with downloading data. Just follow the steps below.
+This Wiki page is a part of [piLINCS](http://pilincs.org) quick help. This page deals with downloading data. Just follow the steps below.
 
 * [STEP 1: Go to piLINCS](http://pilincs.org/)
 * STEP 2: Scroll to the bottom of the home tab page
