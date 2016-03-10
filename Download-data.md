@@ -10,9 +10,6 @@ Note that the links above (and in the home tab of piLINCS) allow one to download
 
 Note also that LINCS data generation effort is on-going. piLINCS is being updated as new data are being added to Panorama. Therefore, the most recent version of the entire data set available through piLINCS changes when new data sets (plates) are being added to Panorama by the [Broad DSGC](http://www.broadinstitute.org/~jjaffe/).
 
-* Alternative STEP1: go to [Export tab](http://eh3.uc.edu/pilincs/#/export/0) and use the Export button in conjunction with n-tuple filters
+* Alternative STEP 1: go to [Export tab](http://eh3.uc.edu/pilincs/#/export/0) and use the Export button in conjunction with n-tuple filters
 
  
-
-For general info see also:
-* [LINCS-DCIC](http://lincs-dcic.org/)
