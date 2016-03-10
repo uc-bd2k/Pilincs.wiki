@@ -1,3 +1,5 @@
+This Wiki page is part of piLINCS quick help. This page deals with downloading data. Just follow the steps below.
+
 * [STEP 1: Go to piLINCS](http://pilincs.org/)
 * STEP 2: Scroll to the bottom of the home tab page
 * STEP 3: Click on either P100 or GCP link to download the entire data set for that assay
