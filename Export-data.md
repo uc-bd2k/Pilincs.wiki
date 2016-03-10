@@ -1,3 +1,9 @@
+This Wiki page is part of piLINCS quick help.
+This page deals with data export at different levels:
+* Raw data: high level data from Panorama with individual measurements using the QC+NORM normalization
+* Profiles: data reorganized as actual profiles with individual replicates
+* Merged profiles: data reorganized as merged/collapsed profiles with replicates collapsed into averaged profiles), These can be exported in conjunction with user defined filters and tuples (assay, cell type, perturbation).
+
 * STEP 1: go to [piLINCS](http://eh3.uc.edu/pilincs/#/)
 * STEP 2: go to [Export tab](http://eh3.uc.edu/pilincs/#/export/0)
 * STEP 3: use 'Filters' in conjunction with a recommender system to restrict your set of profiles to a subset of tuples (assay, cell type, perturbation)
