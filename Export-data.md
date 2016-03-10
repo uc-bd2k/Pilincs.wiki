@@ -4,6 +4,6 @@
 
 For STEP 3, just start typing the name of your favorite cell type (e.g., M to see MCF7 listed below) or perturbation (e.g. R to see Resveratrol listed below).
 
-* STEP 5: use the Export button or use the corresponding API link included below, with "Specified export is also available with API call" prompt.
+* STEP 4: use the Export button or use the corresponding API link included below, with "Specified export is also available with API call" prompt.
 
-in conjunction with n-tuple filters
+Note that the data exported  in STEP4 will be a subset constructed in conjunction with tuple filters defined in STEP 3.
