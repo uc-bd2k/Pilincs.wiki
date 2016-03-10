@@ -16,7 +16,7 @@ The three basic 'views' listed above enable access to three types/levels of prof
 The following visualization methods are used for these different views:
 
 * [Raw data](http://eh3.uc.edu/pilincs/#/raw-data): this tab uses a tabular format to display individual data points (peaks corresponding to a specific analyte/peptide), with links to Panorama
-* [Profiles](http://eh3.uc.edu/pilincs/#/technical-profiles): this view uses a bar chart to represent the entire (P100 or GCP) profile for each technical replicate 
+* [Profiles](http://eh3.uc.edu/pilincs/#/technical-profiles): this view uses a bar chart to represent the entire (P100 or GCP) profile for each technical replicate; the height of bars is used to represent the normalized peak area value (relative abundance of an analyte/peptide) displayed as a real value in the 'Raw data' tab
 * [Merged profiles](http://eh3.uc.edu/pilincs/#/merged-profiles): this view uses a bar chart to display concatenated P100 (blue) and GCP (red) profiles, as long as data is available for a given (cell type, perturbation, dose, time) tuple
 
 For illustration of these different view, see a [poster](https://drive.google.com/file/d/0BzIHjdy8rboLN1lQNVNXTXlhMU0/view) poster with examples and screen shots.
