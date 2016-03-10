@@ -15,7 +15,9 @@ In order to explore these different options while browsing data interactively, o
 
 These three different levels/types of profiles are also used to export data under the [Export tab](http://eh3.uc.edu/pilincs/#/export/0).
 
-Note that 'Merged profiles' with both P100 and GCP profiles require that both are available for any given tuple. If data is available for only one of those profile, only the existing part of the merged profile will be shown.
+Note that merged profiles can also be used to display (and export) joint (concatenated) P100+GCP profiles that effectively provide a more global view of proteomic responses to genetic and/or chemical perturbations across different subspaces/readouts. Concatenation of P100 and GCP takes places at the level of average profiles with technical replicates for any given tuple collapsed.
 
-Note that merged profiles can be also used to display P100+GCP merged profiles that effectively provide a more global view of proteomic responses to perturabations.
+Note that 'Merged profiles' with both P100 and GCP profiles to be concatenated require that both are available for any given tuple (cell type, perturbation, dose, time). Only the existing part of the joint profile will be shown, if data is available for only one of those profile.
+
+
 
