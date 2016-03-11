@@ -1,7 +1,5 @@
 This Wiki page is a part of piLINCS quick help. This page describes how to interactively browse LINCS proteomic profiles available through [piLINCS](http://pilincs.org).
 
-![logo](https://drive.google.com/file/d/0BzIHjdy8rboLY28wWm5yV1Q4Qlk/view?usp=sharing)
-
 Assuming that everything works fine, piLINCS should start with its HOME tab open. Other tabs that allow to navigate between different views are listed in the bar at the top of the page. In order to explore these different options while browsing data interactively, one can jump between views/tabs:
 
 * [piLINCS HOME](http://eh3.uc.edu/pilincs/#/)
